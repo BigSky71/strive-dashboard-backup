@@ -1,17 +1,17 @@
 {
-  "savedAt": "2026-12-27T00:01:37.520Z",
+  "savedAt": "2026-12-28T00:01:41.227Z",
   "payload": {
-    "fetchedAt": "2026-12-27T00:01:37.478Z",
+    "fetchedAt": "2026-12-28T00:01:41.194Z",
     "source": "massive",
     "ticker": "SATA",
     "fullName": "Strive Variable Rate Series A Perpetual Preferred",
     "exchange": "NasdaqGM",
-    "firstTradeDate": "2025-12-26",
+    "firstTradeDate": "2025-12-29",
     "parFloor": 100,
     "qualifyingCoverageStart": "2026-02-22",
     "overlayStatus": {
       "ran": true,
-      "rowsIn": 251,
+      "rowsIn": 250,
       "repo": "BigSky71/strive-dashboard-backup",
       "httpStatus": 200,
       "archivedRows": 251,
@@ -81,19 +81,6 @@
       }
     ],
     "rows": [
-      {
-        "date": "2025-12-26",
-        "open": 94.9,
-        "high": 94.9,
-        "low": 94.5,
-        "close": 94.83,
-        "volume": 45811,
-        "qualifyingShares": null,
-        "qualifyingDollarVolume": null,
-        "qualifyingAvgPrice": null,
-        "qualifyingSource": null,
-        "qualifyingCoverage": "unmeasured"
-      },
       {
         "date": "2025-12-29",
         "open": 94.89,
